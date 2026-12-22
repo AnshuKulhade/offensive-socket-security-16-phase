@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Phase08_ConcurrencyContamination\\Phase08_ConcurrencyContamination.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Attacker\\Attacker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
