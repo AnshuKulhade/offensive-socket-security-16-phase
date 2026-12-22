@@ -257,3 +257,7 @@ No shared keys → no overwrite. Immutable record → no Torn State.
 ## 🔥 One-Line Summary
 
 > `async`/`await` scales your sockets—but shared static state across `await` collapses client isolation and leaks secrets silently.
+
+## POC
+<img width="1842" height="875" alt="Phase08-POC" src="https://github.com/user-attachments/assets/14858034-2c2f-4130-ac6f-f228569e9124" />
+
