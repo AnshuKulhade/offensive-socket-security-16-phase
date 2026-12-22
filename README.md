@@ -17,7 +17,7 @@
 ## ⚡ Quick Start (Latest Phase)
 ```bash
 git clone https://github.com/AnshuKulhade/offensive-socket-security-16-phase.git
-cd offensive-socket-security-16-phase/tree/main/Phase-07-Connection-Reuse-%26-Identity-Bleed
+cd offensive-socket-security-16-phase/tree/main/Phase-08-Concurrency-Contamination
 # Follow the execution steps in the Phase 02 README
 ```
 
