@@ -5,13 +5,13 @@
 **Status:** Ongoing — Actively expanding with weekly phase releases.  
 
 
-**Latest Release:** [Connection Reuse & Identity Bleed](Phase-07-Connection-Reuse-&-Identity-Bleed/)
+**Latest Release:** [Concurrency & Cross-Client Contamination](Phase-08-Concurrency-&-Cross-Client-Contamination/)
 
 
-<img width="1175" height="665" alt="POC" src="https://github.com/user-attachments/assets/3068d937-1df2-4075-97e0-0855eae9133d" />
+<img width="1842" height="875" alt="Phase08-POC" src="https://github.com/user-attachments/assets/14858034-2c2f-4130-ac6f-f228569e9124" />
 
 
->*(Phase 07: Connection Reuse & Identity Collapse — Collapsing application authentication boundaries by exploiting Layer 4 state persistence across three core mechanics: binding user identity to the physical transport layer (Stateful Socket Poisoning), bypassing per-request authorization checks (Tokenless Privilege Execution), and weaponizing HTTP Keep-Alive tunnels to achieve permanent identity bleed.)
+>*(Phase 08: Concurrency & Cross-Client Contamination — Collapsing per-request isolation in async .NET socket servers across three core mechanics: holding per-request data in shared `static Dictionary` memory across an `await` boundary (Shared State Interleaving), splitting paired writes via ThreadPool preemption to fuse one client's identity with another's payload (Torn State / Split-Brain), and exploiting natural microsecond-scale async work (`SHA256`) with zero exceptions to silently leak victim secrets across sockets (Full Overwrite & CWE-362/CWE-200 Leakage).)*
 
 
 ## ⚡ Quick Start (Latest Phase)
